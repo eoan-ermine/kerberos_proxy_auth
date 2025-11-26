@@ -1,0 +1,9 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+find_dependency(OpenSSL REQUIRED)
+
+include("${CMAKE_CURRENT_LIST_DIR}/kerberos_proxy_authTargets.cmake")
+
+check_required_components(kerberos_proxy_auth)
