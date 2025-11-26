@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.15)
 
 project(kerberos_proxy_auth
     VERSION 1.0.0
-    DESCRIPTION "Header-only Kerberos Proxy Authentication library"
+    DESCRIPTION "Header-only Kerberos HTTP Proxy Authentication library"
     LANGUAGES CXX
 )
 
